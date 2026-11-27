@@ -1,0 +1,78 @@
+/* Presentation aligned with the Metric-VLA project page. */
+:root { --ink:#363636; --muted:#4a4a4a; --accent:#2f7fb3; --line:#e5e5e5; --paper:#fff; }
+body { background:#fff; color:#363636; font-family:'Noto Sans',sans-serif; line-height:1.5; }
+h1,h2,h3,h4,.authors,.affiliations { font-family:'Google Sans',sans-serif; }
+a:hover { color:#2f7fb3; }
+.wrap { width:min(960px,calc(100% - 48px)); }
+.site-header { background:#fff; border-bottom:1px solid #eee; }
+.nav { min-height:58px; }
+.wordmark { font-size:18px; letter-spacing:0; }
+.nav-links,.nav-code { font-size:13px; }
+.hero { text-align:center; padding-top:52px; padding-bottom:28px; }
+.hero .eyebrow { justify-content:center; color:#4a4a4a; letter-spacing:.08em; }
+h1 { font-size:clamp(32px,4vw,48px); line-height:1.15; letter-spacing:-.035em; margin:22px 0; }
+h1>span { color:#2f7fb3; font-size:.9em; font-weight:600; line-height:1.2; letter-spacing:-.025em; }
+.hero-summary { font-size:18px; margin:18px 0 24px; }
+.authors,.affiliations,.resources { justify-content:center; }
+.authors { font-size:18px; font-weight:400; gap:8px 16px; }
+.authors>a { margin-right:-16px; }
+.authors a { border:0; color:inherit; }
+.authors a:hover { text-decoration:underline; }
+.affiliations { font-size:16px; color:#4a4a4a; margin-top:8px; }
+.resources { margin-top:22px; gap:7px; }
+.button,.primary,.weights { min-height:40px; padding:8px 18px; border:1px solid #363636; border-radius:999px; background:#363636; color:#fff; font:400 15px/1.4 'Noto Sans',sans-serif; }
+.button:hover,.primary:hover,.weights:hover { background:#4a4a4a; border-color:#4a4a4a; color:#fff; }
+.figure,.hero-figure { padding:0; border:0; border-radius:0; background:transparent; }
+.hero-figure img { max-width:100%; }
+.figure figcaption,.hero-figure figcaption { border:0; margin:0; padding:16px 0 0; font-size:15px; line-height:1.6; color:#4a4a4a; text-align:justify; }
+.capabilities { margin-top:30px; padding:22px 0; }
+.capabilities h3 { font-size:17px; }
+.mini-label,.eyebrow { color:#2f7fb3; }
+.section { padding-block:48px; }
+.section-heading { text-align:center; margin-bottom:28px; }
+.section-heading .eyebrow { display:none; }
+.section h2 { font-size:32px; line-height:1.2; letter-spacing:0; margin:0 0 18px; }
+.abstract { display:block; max-width:768px; margin:0 auto 40px; padding:0; border:0; }
+.abstract h3 { font-size:28px; text-align:center; margin:0 0 24px; }
+.abstract p { color:#4a4a4a; line-height:1.6; text-align:justify; }
+.overview-grid { gap:24px; }
+.method-section,.citation-section { background:#fff; border:0; }
+.result-heading { max-width:none; text-align:center; }
+.result-heading h3 { font-size:23px; letter-spacing:0; }
+.result-group+.result-group { margin-top:42px; padding-top:36px; }
+.figure-title { margin-bottom:12px; }
+.results-table { font-size:14px; }
+.results-table thead th { background:#f6f7f8; color:#4a4a4a; }
+.results-table .ours { background:#e8f0fc; color:#363636; }
+.citation-header { align-items:center; }
+.citation-header h2 { margin-bottom:10px; }
+pre { background:#f5f5f5; color:#363636; border-radius:4px; font-size:13px; line-height:1.6; }
+.related-card { border-radius:4px; }
+.related-card:hover { background:#f7f9fb; }
+.footer { border-top:1px solid #eee; }
+@media(max-width:760px) {
+ .wrap { width:calc(100% - 32px); }
+ .hero { padding-top:36px; }
+ h1 { letter-spacing:-.025em; }
+ h1>span { letter-spacing:-.02em; }
+ .authors { font-size:16px; gap:6px 12px; }
+ .authors>a { margin-right:-12px; }
+ .affiliations { align-items:center; font-size:14px; }
+ .section { padding-block:38px; }
+ .section h2 { font-size:27px; }
+ .hero-figure,.figure { padding:0; }
+ .figure figcaption,.hero-figure figcaption { padding-top:12px; font-size:14px; }
+ .abstract p { font-size:15px; line-height:1.6; }
+ .citation-header { align-items:flex-start; }
+}
+
+/* Mathematical variables are italic; descriptive subscripts stay upright. */
+.math { white-space:nowrap; }
+.math i { font-family: Georgia, "Times New Roman", serif; font-style:italic; }
+.math sub { font-family: "Noto Sans", sans-serif; font-style:normal; font-size:.7em; vertical-align:sub; line-height:0; }
+
+/* Small affiliation marks, aligned with the surrounding institution names. */
+.affiliations > span { display:inline-flex; align-items:baseline; gap:.3em; }
+.affil-logo { display:inline-block; flex:none; width:auto; height:.8em; align-self:center; }
+.affil-logo.logo-mcml { height:.55em; }
+.affil-logo.logo-toyota { height:.9em; }
