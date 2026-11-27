@@ -76,3 +76,5 @@ pre { background:#f5f5f5; color:#363636; border-radius:4px; font-size:13px; line
 .affil-logo { display:inline-block; flex:none; width:auto; height:.8em; align-self:center; }
 .affil-logo.logo-mcml { height:.55em; }
 .affil-logo.logo-toyota { height:.9em; }
+
+.publication-venue { font-family:'Google Sans',sans-serif; font-size:24px; font-weight:600; line-height:1.25; margin:10px 0 20px; }
